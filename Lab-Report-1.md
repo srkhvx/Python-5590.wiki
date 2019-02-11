@@ -1,0 +1,1 @@
+[Complete Report in PDF](https://github.com/srkhvx/Python-5590/blob/Lab-1/Python_Lab1.pdf)
